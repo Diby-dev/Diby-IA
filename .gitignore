@@ -1,0 +1,55 @@
+# ==============================
+# Environnement Python
+# ==============================
+
+# Environnement virtuel de Diby AI
+.venv
+
+
+# ==============================
+# Fichiers Python temporaires
+# ==============================
+
+# Cache Python
+__pycache__
+
+# Fichiers compilés Python
+.pyc
+.pyo
+
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+
+.ipynb_checkpoints
+
+
+# ==============================
+# Modèles entraînés
+# ==============================
+
+# Nous éviterons d'envoyer les gros modèles
+# directement sur GitHub.
+.pt
+.pth
+.bin
+.safetensors
+
+
+# ==============================
+# Données
+# ==============================
+
+# Les datasets peuvent être très volumineux.
+# On décidera plus tard lesquels versionner.
+data
+
+
+# ==============================
+# Système  éditeur
+# ==============================
+
+.vscode
+.DS_Store
+Thumbs.db
